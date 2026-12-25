@@ -1,0 +1,31 @@
+name: Bug report
+description: A skill or script doesn't do what it says
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove company data and names before you post.
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill or script?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: What you asked for, with a made-up example.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Your setup
+      placeholder: Claude Code 2.1, macOS 15, Python 3.12

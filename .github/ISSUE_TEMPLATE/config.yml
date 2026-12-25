@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/with-native/ai-transformation-skills/security/advisories/new
+    about: Please report security problems privately.
+  - name: Get help with an AI transformation
+    url: https://withnative.com/contact
+    about: Native plans, builds and runs these for companies.

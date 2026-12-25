@@ -1,0 +1,5 @@
+workflow,owner,hours_year,time_value,cash_value,risk_value,total_year,readiness,priority,group
+Invoice mismatches,Controller,5280,137280,0,0,137280,3.6,98842,Build now
+Applying customer payments,Treasury manager,2880,69120,0,0,69120,3.6,49766,Quick win
+Expense report checks,Controller,912,21888,0,0,21888,3.0,13133,Park
+Month-end accruals,Controller,360,4680,0,0,4680,2.2,2059,Park

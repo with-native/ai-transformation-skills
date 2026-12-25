@@ -1,0 +1,14 @@
+{
+  "process": "Invoice mismatches: one real case from last week",
+  "steps": [
+    {"name": "Open the invoice and find the PO", "owner": "AP lead", "system": "ERP", "type": "work", "time": "5m"},
+    {"name": "Compare the lines (price off on two)", "owner": "AP lead", "system": "ERP", "type": "work", "time": "6m"},
+    {"name": "Email the buyer", "owner": "AP lead", "system": "Email", "type": "work", "time": "3m"},
+    {"name": "Wait for purchasing to pick it up", "owner": "Buyer", "system": "Email", "type": "wait", "time": "2d"},
+    {"name": "Check the supplier contract, confirm the new price", "owner": "Buyer", "system": "Contracts", "type": "work", "time": "10m"},
+    {"name": "Update the PO price", "owner": "AP lead", "system": "ERP", "type": "work", "time": "5m"},
+    {"name": "Wait for the approval run", "owner": "AP lead", "system": "ERP", "type": "wait", "time": "1d"},
+    {"name": "Freight line also wrong: redo", "owner": "AP lead", "system": "ERP", "type": "rework", "time": "5m"},
+    {"name": "Release the invoice", "owner": "AP lead", "system": "ERP", "type": "work", "time": null}
+  ]
+}

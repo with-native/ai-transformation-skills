@@ -1,0 +1,22 @@
+{
+  "workflow": "Invoice mismatches",
+  "volume_month": 1100,
+  "minutes_each": 24,
+  "cost_per_hour": 52,
+  "ai_share": 0.48,
+  "freed_hours_used": 0.7,
+  "review_minutes_each": 2,
+  "cash_year": null,
+  "errors_avoided_year": null,
+  "one_time_costs": {
+    "build_and_integration": 68000,
+    "training_and_rollout": 6000,
+    "security_and_privacy_review": null
+  },
+  "monthly_costs": {
+    "software": 1400,
+    "model_usage": 300,
+    "maintenance_and_support": 1000
+  },
+  "adoption": [0, 0, 0.25, 0.5, 0.75, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85]
+}

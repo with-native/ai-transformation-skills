@@ -1,0 +1,21 @@
+{
+  "workflow": "",
+  "volume_month": null,
+  "minutes_each": null,
+  "cost_per_hour": null,
+  "ai_share": null,
+  "freed_hours_used": null,
+  "review_minutes_each": null,
+  "cash_year": null,
+  "errors_avoided_year": null,
+  "one_time_costs": {
+    "build_and_integration": null,
+    "training_and_rollout": null
+  },
+  "monthly_costs": {
+    "software": null,
+    "model_usage": null,
+    "maintenance_and_support": null
+  },
+  "adoption": [null, null, null, null, null, null, null, null, null, null, null, null]
+}

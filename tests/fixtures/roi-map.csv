@@ -1,0 +1,11 @@
+workflow,owner,volume_month,minutes_each,ai_share,cost_per_hour,cash_year,error_rate,cost_per_error,share_prevented,rules,inputs,access,owner_score,exceptions
+Order entry from email and PDF,Order desk lead,833.33,60,0.85,60,35068,0.025,150,0.7,5,3,4,5,4
+Deductions and short-pay disputes,Credit and collections manager,250,45,0.55,60,300000,0,0,0,3,2,3,4,2
+Proof of delivery and invoice matching,Billing lead,900,10,0.8,60,0,0.015,300,0.7,5,3,4,4,4
+Month-end shipment-to-invoice reconciliation,Controller,1,2400,0.6,60,0,0,0,0,4,4,4,3,3
+Supplier PO confirmations and date chasing,Purchasing lead,1200,12,0.75,60,0,0.02,400,0.5,5,4,3,4,4
+Where is my order? inquiries,Customer service lead,2500,8,0.75,60,0,0,0,0,5,4,4,4,4
+Returns authorizations,Customer service lead,180,30,0.65,60,0,0.03,200,0.6,4,3,3,3,3
+Credit hold reviews,Credit manager,300,30,0.6,60,40000,0.01,2500,0.4,4,4,3,3,3
+Order changes and cancellations,Order desk lead,400,25,0.7,60,0,0.04,120,0.6,4,3,4,4,3
+Freight quotes and carrier booking,Logistics lead,600,15,0.6,60,120000,0,0,0,4,4,2,3,3

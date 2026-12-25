@@ -1,0 +1,8 @@
+workflow,owner,volume_month,minutes_each,ai_share,cost_per_hour,cash_year,error_rate,cost_per_error,share_prevented,rules,inputs,access,owner_score,exceptions
+Invoice mismatches,Controller,1100,24,0.5,52,,,,,3,4,3,5,3
+Applying customer payments,Treasury manager,2400,6,0.5,48,,,,,4,4,3,4,3
+Expense report checks,Controller,380,12,0.5,48,,,,,4,3,2,3,3
+Month-end accruals,Controller,40,45,0.2,65,,,,,1,2,3,3,2
+Supplier statement reconciliation,,90,,,,,,,,,,,,
+Supplier payment run,CFO,,,,,,,,,,,,,
+Supplier credits backlog,,,,,,,,,,,,,,

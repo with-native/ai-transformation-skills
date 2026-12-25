@@ -1,0 +1,12 @@
+{
+  "name": "with-native",
+  "owner": { "name": "Native", "url": "https://withnative.com" },
+  "metadata": { "description": "AI transformation skills from Native" },
+  "plugins": [
+    {
+      "name": "ai-transformation-skills",
+      "source": "./",
+      "description": "Six skills for planning an AI transformation, from mapping a department to the 12-month roadmap."
+    }
+  ]
+}
