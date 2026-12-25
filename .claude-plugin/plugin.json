@@ -1,5 +1,6 @@
 {
   "name": "ai-transformation-skills",
+  "displayName": "AI Transformation Skills",
   "description": "Six skills for planning an AI transformation: map a department, pick the first workflow, check readiness, set approval rules, build the business case and write the 12-month roadmap.",
   "version": "1.0.0",
   "author": { "name": "Native", "url": "https://withnative.com" },
